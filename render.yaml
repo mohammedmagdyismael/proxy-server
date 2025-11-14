@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: twilio-proxy
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: LOCAL_HTTP_URL
+        value: http://localhost:3000
+      - key: LOCAL_WS_URL
+        value: ws://localhost:8080
+      - key: PORT
+        value: 3001
+
